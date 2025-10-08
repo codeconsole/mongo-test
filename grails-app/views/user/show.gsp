@@ -26,7 +26,7 @@
         </section>
         <section class="row">
             <div id="show-user" class="col-12 content scaffold-show" role="main">
-                <h1><g:message code="default.show.label" args="[entityName]" /></h1>
+                <h1><g:message code="default.show.label" args="[entityName]" /> <g:meta name="info.app.grailsVersion"/> ${grails.util.Holders.applicationContext.getBeansOfType(org.grails.datastore.mapping.core.Datastore).values()*.class.simpleName.collect{ it - 'Datastore' }.join(', ')}</h1>
                 <g:if test="${flash.message}">
                     <div class="alert alert-primary" role="alert"><i class="bi-info-circle"></i> ${flash.message}</div>
                 </g:if>
