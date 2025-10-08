@@ -16,8 +16,4 @@ class User {
         created nullable: true, display: false
         modified nullable: true, display: false
     }
-
-     static mapping = {
-        table '`user`' 
-    }
 }

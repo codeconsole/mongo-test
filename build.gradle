@@ -12,7 +12,6 @@ buildscript {
     dependencies {
         classpath platform("org.apache.grails:grails-bom:$grailsVersion")
         classpath "org.apache.grails:grails-gradle-plugins"
-        classpath "org.apache.grails:grails-data-hibernate5"
         classpath "cloud.wondrify:asset-pipeline-gradle"
     }
 }
@@ -58,14 +57,14 @@ dependencies {
     implementation "org.apache.grails:grails-layout"
     implementation "org.apache.grails:grails-interceptors"
     implementation "org.apache.grails:grails-scaffolding"
-    implementation "org.apache.grails:grails-data-hibernate5"
+    implementation "org.apache.grails:grails-data-mongodb"
     implementation "org.apache.grails:grails-gsp"
     integrationTestImplementation testFixtures("org.apache.grails:grails-geb")
     profile "org.apache.grails.profiles:web"
     runtimeOnly "org.fusesource.jansi:jansi"
-    runtimeOnly "com.h2database:h2"
-    runtimeOnly "com.zaxxer:HikariCP"
     runtimeOnly "cloud.wondrify:asset-pipeline-grails"
+    implementation "org.testcontainers:mongodb:1.19.3"
+    implementation "org.testcontainers:spock:1.19.3"
     testAndDevelopmentOnly "org.webjars.npm:bootstrap"
     testAndDevelopmentOnly "org.webjars.npm:bootstrap-icons"
     testAndDevelopmentOnly "org.webjars.npm:jquery"
